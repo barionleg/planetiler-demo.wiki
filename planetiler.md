@@ -29,7 +29,8 @@ for more of the backstory.
 See the [live demo](https://barionleg.github.io/planetiler-demo/) of vector tiles created by Planetiler and hosted by
 the [OpenStreetMap Americana Project](https://github.com/ZeLonewolf/openstreetmap-americana/).
 
-[![Planetiler Demo Screenshot](./diagrams/demo.png)](https://onthegomap.github.io/planetiler-demo/)
+
+[![Planetiler Demo Screenshot](https://github.com/user-attachments/assets/bcb13176-3820-4d96-966d-5c5ef93a8b61)](https://bariolé.github.io/planetiler-demo/)
 Style [© OpenMapTiles](https://www.openmaptiles.org/)
 &middot; Data [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
