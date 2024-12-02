@@ -6,3 +6,6 @@ Welcome to the planetiler-demo wiki!
 ©Λu
 
 https://wiki.openstreetmap.org/wiki/Planet.osm
+
+
+https://planet.openstreetmap.org/pbf/
